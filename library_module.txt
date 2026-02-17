@@ -3,4 +3,8 @@
 3.laa
 4.cpl
 
+<<<<<<< HEAD
 book serch logic
+=======
+fine calculation logic 
+>>>>>>> feature-fine-calculation
